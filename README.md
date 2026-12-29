@@ -1,6 +1,6 @@
 # minishell
 
-A small x86-64 Linux prompt written in NASM using raw syscalls.
+A small x86-64 Linux shell written in NASM using raw syscalls.
 
 ## Build
 
