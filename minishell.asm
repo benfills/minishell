@@ -1,7 +1,7 @@
 global _start
 
 section .data
-prompt db "benfills@VadlanMilan:~$ "
+prompt db "benfills@lab:~$ "
 lenprompt equ $ - prompt
 
 section .bss
