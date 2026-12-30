@@ -22,15 +22,20 @@ _start:
     mov rdx, lenwadah
     syscall
 
+    cmp rax, 0
+    jz exit
+
     mov rdx, rax
     mov rax, 1
     mov rdi, 1
     syscall
 
-    mov rbx, 0x0000000A74697865
+    mov rbx, `exit\n`
     cmp qword [rsi], rbx
     mov qword [wadah], 0
     jnz _start
+
+exit:
     mov rax, 60
     mov rdi, 0
     syscall
